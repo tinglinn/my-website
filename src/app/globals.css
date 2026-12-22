@@ -274,7 +274,7 @@ a:hover {
 
 .cat figcaption {
   margin-top: 10px;
-  color: var(--quiet);
+  color: var(--accent);
   white-space: nowrap;
   font-family: var(--font-name), Georgia, serif;
   font-size: 19px;
@@ -331,6 +331,26 @@ a:hover {
   .category {
     grid-template-columns: minmax(0, 1fr);
     row-gap: 14px;
+  }
+
+  .cat {
+    width: 100px;
+    margin-right: 0;
+  }
+
+  .cat img {
+    width: 84px;
+    margin: 0 auto;
+  }
+
+  .cat figcaption {
+    margin-top: 8px;
+    font-size: 17px;
+  }
+
+  .star {
+    width: 11px;
+    height: 11px;
   }
 
   .contact div {
