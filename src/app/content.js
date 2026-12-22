@@ -43,6 +43,7 @@ export const writing = [
         titles: [{ text: '“Piano”', href: 'https://poetrysociety.org/poems/piano' }],
         venue: 'Poetry Society of America',
         date: '2026',
+        note: 'Winner of the 2026 Storefront Poem Open Call',
       },
       {
         titles: [{ text: '“Leaving”' }],
@@ -104,7 +105,7 @@ export const writing = [
         date: '2021',
       },
       {
-        titles: [{ text: 'On gender-bending fandoms', href: 'https://chaoyangtrap.house/male-idol-female-lover/' }],
+        titles: [{ text: 'On gender-bending fandoms', href: 'https://chaoya.ng/p/ep2-nisu-luo-xiang' }],
         venue: 'Chaoyang Trap',
         date: '2021',
       },

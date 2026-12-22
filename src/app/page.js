@@ -1,5 +1,6 @@
 import { Fragment } from 'react'
 import Image from 'next/image'
+import Confetti from './components/confetti'
 import Tabs from './components/tabs'
 import { cat, contact, photo, writing } from './content'
 
@@ -20,7 +21,7 @@ function Work({ titles, venue, date, note }) {
         ))}
       </p>
       <p className="details">
-        {venue}, {date}{note && `. ${note}`}
+        {venue}, {date}{note && <>. <i>{note}</i></>}
       </p>
     </li>
   )
@@ -60,6 +61,7 @@ export default function Home() {
             <div className="print">
               <Image {...photo} alt={photo.alt} sizes="(max-width: 600px) 160px, 120px" priority />
             </div>
+            <Confetti />
           </div>
         )}
         <div className="bio">
@@ -69,7 +71,7 @@ export default function Home() {
             Quarterly Review</cite>, <cite>Washington Square Review</cite>, <cite>The
             Margins</cite>, and elsewhere. Her essays and criticism can be found in <cite>The
             Nation</cite> and <cite>The Baffler</cite>. She was part of <a
-            href="https://chaoyangtrap.house/">Chaoyang Trap</a> (2021–2023), an experimental
+            href="https://chaoya.ng">Chaoyang Trap</a> (2021–2023), an experimental
             newsletter about the Chinese internet.
           </p>
           <p>
