@@ -1,10 +1,10 @@
 :root {
-  --ground: #eef0ea;
-  --ink: #2b322c;
-  --quiet: #5d675e;
-  --name: #3f5a4a;
-  --label: #87593f;
-  --line: #bcc4b8;
+  --ground: #ffffff;
+  --ink: #2e2e2e;
+  --quiet: #6b6b6b;
+  --line: #dedede;
+  --accent: #4a6b57;
+  --accent-soft: #a9bdb0;
 }
 
 html {
@@ -54,7 +54,7 @@ a {
 }
 
 a:hover {
-  color: var(--label);
+  color: var(--accent);
 }
 
 /* Intro */
@@ -70,7 +70,6 @@ a:hover {
 .intro h1 {
   grid-column: 1 / -1;
   margin: 0 0 32px;
-  color: var(--name);
   font-family: var(--font-name), Georgia, serif;
   font-size: clamp(48px, 8vw, 60px);
   font-weight: 400;
@@ -114,12 +113,12 @@ a:hover {
 }
 
 .tabs button:hover {
-  color: var(--name);
+  color: var(--accent);
 }
 
 .tabs button[aria-selected='true'] {
-  border-bottom-color: var(--name);
-  color: var(--name);
+  border-bottom-color: var(--accent);
+  color: var(--accent);
   font-weight: 500;
 }
 
@@ -137,7 +136,7 @@ a:hover {
 
 .category h2,
 .contact dt {
-  color: var(--label);
+  color: var(--accent);
   font-weight: 500;
 }
 
@@ -153,7 +152,7 @@ a:hover {
 }
 
 .title a {
-  text-decoration-color: var(--line);
+  text-decoration-color: var(--accent-soft);
 }
 
 .title a:hover {
@@ -185,7 +184,7 @@ a:hover {
 }
 
 .contact a {
-  text-decoration-color: var(--line);
+  text-decoration-color: var(--accent-soft);
 }
 
 @media (max-width: 600px) {
