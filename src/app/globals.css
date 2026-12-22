@@ -121,10 +121,10 @@ a:hover {
 
 .tabs .underline {
   position: absolute;
-  bottom: -3px;
+  bottom: -5px;
   left: -2px;
   width: calc(100% + 4px);
-  height: 10px;
+  height: 12px;
   fill: var(--accent);
   pointer-events: none;
 }
