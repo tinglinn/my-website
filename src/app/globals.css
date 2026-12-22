@@ -159,6 +159,7 @@ a:hover {
   display: grid;
   gap: 12px;
   margin: 0;
+  font-size: 18px;
 }
 
 .contact div {
