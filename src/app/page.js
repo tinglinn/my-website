@@ -7,7 +7,7 @@ function Title({ text, book, href }) {
   return href ? <a href={href}>{title}</a> : title
 }
 
-function Work({ titles, kind, venue, date, note }) {
+function Work({ titles, venue, date, note }) {
   return (
     <li>
       <p className="title">
@@ -19,7 +19,7 @@ function Work({ titles, kind, venue, date, note }) {
         ))}
       </p>
       <p className="details">
-        {kind} in {venue}{date && `, ${date}`}{note && `. ${note}`}
+        {venue}, {date}{note && `. ${note}`}
       </p>
     </li>
   )
@@ -29,8 +29,8 @@ export default function Home() {
   return (
     <>
       <header className="intro">
+        <h1>Ting Lin</h1>
         <div className="bio">
-          <h1>Ting Lin</h1>
           <p>Ting Lin is a writer and engineer based in Oakland, California.</p>
           <p>
             Her poems have appeared in <cite>The Cincinnati Review</cite>, <cite>Michigan
@@ -54,9 +54,9 @@ export default function Home() {
         </nav>
       </header>
 
-      {writing.map(({ year, works }) => (
-        <section className="year" key={year}>
-          <h2>{year}</h2>
+      {writing.map(({ category, works }) => (
+        <section className="category" key={category}>
+          <h2>{category}</h2>
           <ul>
             {works.map((work) => <Work key={work.titles[0].text} {...work} />)}
           </ul>
