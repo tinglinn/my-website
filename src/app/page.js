@@ -1,5 +1,6 @@
 import { Fragment } from 'react'
 import Image from 'next/image'
+import Confetti from './components/confetti'
 import Tabs from './components/tabs'
 import { cat, contact, photo, writing } from './content'
 
@@ -60,6 +61,7 @@ export default function Home() {
             <div className="print">
               <Image {...photo} alt={photo.alt} sizes="(max-width: 600px) 160px, 120px" priority />
             </div>
+            <Confetti />
           </div>
         )}
         <div className="bio">

@@ -166,6 +166,18 @@ a:hover {
   transform: rotate(-6deg);
 }
 
+.confetti {
+  position: absolute;
+  z-index: 2;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  filter: drop-shadow(0 0.5px 0.6px rgb(40 36 50 / 0.3));
+  pointer-events: none;
+}
+
 /* Tabs */
 
 .tabs {
