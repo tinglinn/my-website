@@ -8,6 +8,13 @@ const instrumentSans = localFont({
   ],
 })
 
+const instrumentSerif = localFont({
+  src: './fonts/instrument-serif-latin-400-normal.woff2',
+  weight: '400',
+  variable: '--font-name',
+  adjustFontFallback: 'Times New Roman',
+})
+
 export const metadata = {
   title: 'Ting Lin',
   description: 'Ting Lin is a writer and engineer based in Oakland, California.',
@@ -15,7 +22,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={instrumentSans.className}>
+    <html lang="en" className={`${instrumentSans.className} ${instrumentSerif.variable}`}>
       <body>
         <main className="page">{children}</main>
       </body>
