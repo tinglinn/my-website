@@ -19,9 +19,12 @@ export const writing = [
     category: 'Poetry',
     works: [
       {
-        titles: [{ text: '“The Happiest Place on Earth”' }, { text: '“One Year”' }],
+        titles: [
+          { text: '“The Happiest Place on Earth”', href: 'https://sites.lsa.umich.edu/mqr/current-issue-summer-2026/' },
+          { text: '“One Year”', href: 'https://sites.lsa.umich.edu/mqr/current-issue-summer-2026/' },
+        ],
         venue: 'Michigan Quarterly Review',
-        date: 'forthcoming',
+        date: '2026',
       },
       {
         titles: [{ text: '“Piano”', href: 'https://poetrysociety.org/poems/piano' }],
