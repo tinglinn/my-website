@@ -126,14 +126,4 @@ export const writing = [
       },
     ],
   },
-  {
-    category: 'Zines',
-    works: [
-      {
-        titles: [{ text: 'On memory, responsibility and 1989', href: 'https://drive.google.com/file/d/17AgewwmA6mgE5tMbDf3xL9omo8lRJrkO/view?usp=sharing' }],
-        venue: '__ Generation',
-        date: '2022',
-      },
-    ],
-  },
 ]
