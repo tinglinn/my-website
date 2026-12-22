@@ -1,7 +1,7 @@
 import { Fragment } from 'react'
 import Image from 'next/image'
 import Tabs from './components/tabs'
-import { contact, photo, writing } from './content'
+import { contact, photos, writing } from './content'
 
 function Title({ text, book, href }) {
   const title = <>{text}{book && <> <cite>{book}</cite></>}</>
@@ -50,6 +50,19 @@ function Contact() {
   )
 }
 
+function PhotoStrip() {
+  return (
+    <div className="strip">
+      <svg className="clip" viewBox="0 0 22 52" aria-hidden="true">
+        <path d="M7.4 17C7.1 24 7.5 31 7.3 37.2 7.8 43.2 14.8 43 14.9 36.8 15.1 28 14.3 19 14.7 10.2 14.2 2 3.6 2.3 3.3 10.6 3.7 20 3 31 3.5 40.3 4.3 51 18.9 50.3 18.7 39 18.9 31 18.2 22 18.5 14.5" />
+      </svg>
+      {photos.map(({ src, alt }) => (
+        <Image key={src} src={src} alt={alt} width={480} height={640} sizes="(max-width: 600px) 96px, 88px" priority />
+      ))}
+    </div>
+  )
+}
+
 export default function Home() {
   return (
     <>
@@ -70,11 +83,7 @@ export default function Home() {
             computer science.
           </p>
         </div>
-        {photo && (
-          <div className="photo">
-            <Image src={photo.src} alt={photo.alt} fill sizes="200px" priority />
-          </div>
-        )}
+        {photos.length > 0 && <PhotoStrip />}
       </header>
 
       <Tabs

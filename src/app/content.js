@@ -1,8 +1,12 @@
 // Everything you are likely to edit lives in this file.
 
-// To show a photo, put the file in public/images and set, for example:
-// export const photo = { src: '/images/ting.jpg', alt: 'Ting Lin' }
-export const photo = null
+// The photo strip. Each picture is a 3:4 portrait in public/images. Only the first
+// needs a description, since it speaks for the whole strip. An empty list hides it.
+export const photos = [
+  { src: '/images/photobooth-1.jpg', alt: 'Three photo booth portraits of Ting Lin' },
+  { src: '/images/photobooth-2.jpg', alt: '' },
+  { src: '/images/photobooth-3.jpg', alt: '' },
+]
 
 export const contact = [
   { label: 'Email', text: 'tinglin0708@gmail.com', href: 'mailto:tinglin0708@gmail.com' },
