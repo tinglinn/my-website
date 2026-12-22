@@ -66,8 +66,8 @@ export default function Home() {
             newsletter about the Chinese internet.
           </p>
           <p>
-            She holds a B.A. in linguistics and an M.S. in computer science from Stanford
-            University.
+            She graduated from Stanford University with a B.A. in linguistics and an M.S. in
+            computer science.
           </p>
         </div>
         {photo && (
