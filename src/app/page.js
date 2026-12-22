@@ -59,14 +59,15 @@ export default function Home() {
           <p>Ting Lin is a writer and engineer based in Oakland, California.</p>
           <p>
             Her poems have appeared in <cite>The Cincinnati Review</cite>, <cite>Michigan
-            Quarterly Review</cite>, <cite>The Margins</cite> and more. Her essays and criticism
-            can be found in <cite>The Nation</cite> and <cite>The Baffler</cite>. She was part
-            of <a href="https://chaoyangtrap.house/">Chaoyang Trap</a> (2021–2023), an
-            experimental newsletter about the Chinese internet.
+            Quarterly Review</cite>, <cite>Washington Square Review</cite>, <cite>The
+            Margins</cite>, and elsewhere. Her essays and criticism can be found in <cite>The
+            Nation</cite> and <cite>The Baffler</cite>. She was part of <a
+            href="https://chaoyangtrap.house/">Chaoyang Trap</a> (2021–2023), an experimental
+            newsletter about the Chinese internet.
           </p>
           <p>
-            She holds a B.A. in linguistics and an M.S. in computer science from Stanford
-            University.
+            She graduated from Stanford University with a B.A. in linguistics and an M.S. in
+            computer science.
           </p>
         </div>
         {photo && (
