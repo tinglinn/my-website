@@ -63,7 +63,7 @@ a:hover {
 .intro {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
-  column-gap: 48px;
+  column-gap: 68px;
   align-items: start;
   margin-bottom: 56px;
 }
@@ -195,10 +195,10 @@ a:hover {
 
 .tabs .underline {
   position: absolute;
-  bottom: -5px;
+  bottom: -3px;
   left: -2px;
   width: calc(100% + 4px);
-  height: 12px;
+  height: 10px;
   fill: var(--accent);
   pointer-events: none;
 }
