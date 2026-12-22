@@ -90,7 +90,12 @@ export default function Home() {
       {cat && (
         <figure className="cat">
           <Image src={cat.src} width={cat.width} height={cat.height} alt={cat.alt} sizes="120px" />
-          <figcaption>{cat.caption}</figcaption>
+          <figcaption>
+            {cat.caption}
+            <svg className="star" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12.3 1.6 15 8.7 22.6 9.2 16.7 14 18.8 21.5 12.2 17.3 5.6 21.8 7.5 14.2 1.5 9.5 9.1 8.9Z" />
+            </svg>
+          </figcaption>
         </figure>
       )}
     </>

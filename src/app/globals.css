@@ -26,7 +26,7 @@ body {
 .page {
   max-width: 768px;
   margin: 0 auto;
-  padding: clamp(40px, 8vw, 104px) 24px;
+  padding: clamp(40px, 8vw, 104px) 24px clamp(32px, 4vw, 48px);
 }
 
 h1,
@@ -260,7 +260,7 @@ a:hover {
 
 .cat {
   width: 120px;
-  margin: 88px auto 0;
+  margin: 48px 6px 0 auto;
   text-align: center;
 }
 
@@ -275,9 +275,21 @@ a:hover {
 .cat figcaption {
   margin-top: 10px;
   color: var(--quiet);
+  white-space: nowrap;
   font-family: var(--font-name), Georgia, serif;
   font-size: 19px;
   line-height: 1.2;
+}
+
+.star {
+  width: 12px;
+  height: 12px;
+  margin-left: 5px;
+  vertical-align: 1px;
+  fill: var(--accent);
+  stroke: var(--accent);
+  stroke-width: 1.5;
+  stroke-linejoin: round;
 }
 
 @media (max-width: 600px) {
