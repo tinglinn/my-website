@@ -268,7 +268,7 @@ a:hover {
   .intro h1 {
     position: relative;
     z-index: 1;
-    margin-bottom: 32px;
+    margin-bottom: 48px;
     font-size: var(--name);
   }
 
