@@ -69,7 +69,7 @@ export default function Home() {
             Quarterly Review</cite>, <cite>Washington Square Review</cite>, <cite>The
             Margins</cite>, and elsewhere. Her essays and criticism can be found in <cite>The
             Nation</cite> and <cite>The Baffler</cite>. She was part of <a
-            href="https://chaoyangtrap.house/">Chaoyang Trap</a> (2021–2023), an experimental
+            href="https://chaoya.ng">Chaoyang Trap</a> (2021–2023), an experimental
             newsletter about the Chinese internet.
           </p>
           <p>

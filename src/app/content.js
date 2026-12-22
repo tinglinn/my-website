@@ -104,7 +104,7 @@ export const writing = [
         date: '2021',
       },
       {
-        titles: [{ text: 'On gender-bending fandoms', href: 'https://chaoyangtrap.house/male-idol-female-lover/' }],
+        titles: [{ text: 'On gender-bending fandoms', href: 'https://chaoya.ng/p/ep2-nisu-luo-xiang' }],
         venue: 'Chaoyang Trap',
         date: '2021',
       },
