@@ -2,7 +2,6 @@
   --ground: #ffffff;
   --ink: #2e2e2e;
   --quiet: #6b6b6b;
-  --line: #dedede;
   --accent: #8c4a78;
   --accent-soft: #c793b7;
 }
@@ -97,31 +96,26 @@ a:hover {
 
 .tabs {
   display: flex;
-  gap: 28px;
-  margin-bottom: 40px;
-  border-bottom: 1px solid var(--line);
+  flex-wrap: wrap;
+  column-gap: 28px;
+  margin-bottom: 32px;
 }
 
 .tabs button {
   min-height: 44px;
-  margin-bottom: -1px;
   padding: 0;
   border: 0;
-  border-bottom: 3px solid transparent;
   background: none;
   color: var(--quiet);
-  font: inherit;
+  font-family: var(--font-name), Georgia, serif;
+  font-size: 30px;
+  line-height: 1.2;
   cursor: pointer;
 }
 
-.tabs button:hover {
-  color: var(--accent);
-}
-
+.tabs button:hover,
 .tabs button[aria-selected='true'] {
-  border-bottom-color: var(--accent);
   color: var(--accent);
-  font-weight: 500;
 }
 
 /* Writing */
