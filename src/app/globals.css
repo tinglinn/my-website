@@ -108,7 +108,7 @@ a:hover {
   background: none;
   color: var(--quiet);
   font-family: var(--font-name), Georgia, serif;
-  font-size: 30px;
+  font-size: 25px;
   line-height: 1.2;
   cursor: pointer;
 }
