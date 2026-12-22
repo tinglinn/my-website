@@ -108,7 +108,7 @@ a:hover {
   background: none;
   color: var(--quiet);
   font-family: var(--font-name), Georgia, serif;
-  font-size: 25px;
+  font-size: 27px;
   line-height: 1.2;
   cursor: pointer;
 }
@@ -159,7 +159,6 @@ a:hover {
   display: grid;
   gap: 12px;
   margin: 0;
-  font-size: 18px;
 }
 
 .contact div {
