@@ -19,6 +19,11 @@ export const writing = [
     category: 'Poetry',
     works: [
       {
+        titles: [{ text: '“America”' }],
+        venue: 'Raleigh Review',
+        date: 'forthcoming',
+      },
+      {
         titles: [
           { text: '“The Happiest Place on Earth”', href: 'https://sites.lsa.umich.edu/mqr/current-issue-summer-2026/' },
           { text: '“One Year”', href: 'https://sites.lsa.umich.edu/mqr/current-issue-summer-2026/' },
