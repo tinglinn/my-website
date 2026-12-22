@@ -55,6 +55,13 @@ export default function Home() {
     <>
       <header className="intro">
         <h1>Ting Lin</h1>
+        {photo && (
+          <div className="photo">
+            <div className="print">
+              <Image {...photo} alt={photo.alt} sizes="(max-width: 600px) 160px, 120px" priority />
+            </div>
+          </div>
+        )}
         <div className="bio">
           <p>Ting Lin is a writer and engineer based in Oakland, California.</p>
           <p>
@@ -70,11 +77,6 @@ export default function Home() {
             computer science.
           </p>
         </div>
-        {photo && (
-          <div className="photo">
-            <Image src={photo.src} alt={photo.alt} fill sizes="200px" priority />
-          </div>
-        )}
       </header>
 
       <Tabs

@@ -1,8 +1,8 @@
 // Everything you are likely to edit lives in this file.
 
-// To show a photo, put the file in public/images and set, for example:
-// export const photo = { src: '/images/ting.jpg', alt: 'Ting Lin' }
-export const photo = null
+// The taped photo. The file goes in public/images, without its white border, which
+// the page draws. To hide the photo, set this to null.
+export const photo = { src: '/images/ting.jpg', width: 480, height: 648, alt: 'Ting Lin' }
 
 export const contact = [
   { label: 'Email', text: 'tinglin0708@gmail.com', href: 'mailto:tinglin0708@gmail.com' },
