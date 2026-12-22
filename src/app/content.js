@@ -4,6 +4,15 @@
 // the page draws. To hide the photo, set this to null.
 export const photo = { src: '/images/ting.jpg', width: 480, height: 648, alt: 'Ting Lin' }
 
+// The cutout at the bottom of the page. To hide it, set this to null.
+export const cat = {
+  src: '/images/bean.webp',
+  width: 480,
+  height: 679,
+  alt: 'A tabby cat with a white chest and paws, sitting and looking to one side',
+  caption: 'my cat bean',
+}
+
 export const contact = [
   { label: 'Email', text: 'tinglin0708@gmail.com', href: 'mailto:tinglin0708@gmail.com' },
   { label: 'Twitter', text: '@imtootiredfor', href: 'https://twitter.com/imtootiredfor' },
