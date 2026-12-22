@@ -43,6 +43,7 @@ export const writing = [
         titles: [{ text: '“Piano”', href: 'https://poetrysociety.org/poems/piano' }],
         venue: 'Poetry Society of America',
         date: '2026',
+        note: 'Winner of the 2026 Storefront Poem Open Call',
       },
       {
         titles: [{ text: '“Leaving”' }],

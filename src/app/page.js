@@ -21,7 +21,7 @@ function Work({ titles, venue, date, note }) {
         ))}
       </p>
       <p className="details">
-        {venue}, {date}{note && `. ${note}`}
+        {venue}, {date}{note && <>. <i>{note}</i></>}
       </p>
     </li>
   )
