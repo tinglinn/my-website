@@ -1,6 +1,7 @@
 import { Fragment } from 'react'
 import Image from 'next/image'
-import { links, photo, writing } from './content'
+import Tabs from './components/tabs'
+import { contact, photo, writing } from './content'
 
 function Title({ text, book, href }) {
   const title = <>{text}{book && <> <cite>{book}</cite></>}</>
@@ -22,6 +23,30 @@ function Work({ titles, venue, date, note }) {
         {venue}, {date}{note && `. ${note}`}
       </p>
     </li>
+  )
+}
+
+function Writing() {
+  return writing.map(({ category, works }) => (
+    <section className="category" key={category}>
+      <h2>{category}</h2>
+      <ul>
+        {works.map((work) => <Work key={work.titles[0].text} {...work} />)}
+      </ul>
+    </section>
+  ))
+}
+
+function Contact() {
+  return (
+    <dl className="contact">
+      {contact.map(({ label, text, href }) => (
+        <div key={label}>
+          <dt>{label}</dt>
+          <dd><a href={href}>{text}</a></dd>
+        </div>
+      ))}
+    </dl>
   )
 }
 
@@ -49,19 +74,15 @@ export default function Home() {
             <Image src={photo.src} alt={photo.alt} fill sizes="200px" priority />
           </div>
         )}
-        <nav aria-label="Links">
-          {links.map(({ label, href }) => <a key={label} href={href}>{label}</a>)}
-        </nav>
       </header>
 
-      {writing.map(({ category, works }) => (
-        <section className="category" key={category}>
-          <h2>{category}</h2>
-          <ul>
-            {works.map((work) => <Work key={work.titles[0].text} {...work} />)}
-          </ul>
-        </section>
-      ))}
+      <Tabs
+        label="Selected writing and contact"
+        tabs={[
+          { id: 'writing', label: 'Selected Writing', content: <Writing /> },
+          { id: 'contact', label: 'Contact', content: <Contact /> },
+        ]}
+      />
     </>
   )
 }

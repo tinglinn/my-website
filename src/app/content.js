@@ -4,11 +4,11 @@
 // export const photo = { src: '/images/ting.jpg', alt: 'Ting Lin' }
 export const photo = null
 
-export const links = [
-  { label: 'Games', href: 'https://tinglin.itch.io/' },
-  { label: 'Email', href: 'mailto:tinglin0708@gmail.com' },
-  { label: 'Twitter', href: 'https://twitter.com/imtootiredfor' },
-  { label: 'GitHub', href: 'https://github.com/tinglinn' },
+export const contact = [
+  { label: 'Email', text: 'tinglin0708@gmail.com', href: 'mailto:tinglin0708@gmail.com' },
+  { label: 'Twitter', text: '@imtootiredfor', href: 'https://twitter.com/imtootiredfor' },
+  { label: 'GitHub', text: 'tinglinn', href: 'https://github.com/tinglinn' },
+  { label: 'Games', text: 'tinglin.itch.io', href: 'https://tinglin.itch.io/' },
 ]
 
 // Newest first within each category. Each work has one or more titles; leave
