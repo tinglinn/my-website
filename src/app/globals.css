@@ -3,8 +3,8 @@
   --ink: #2e2e2e;
   --quiet: #6b6b6b;
   --line: #dedede;
-  --accent: #4a6b57;
-  --accent-soft: #a9bdb0;
+  --accent: #8c4a78;
+  --accent-soft: #c793b7;
 }
 
 html {
@@ -49,12 +49,14 @@ p {
 
 a {
   color: inherit;
-  text-decoration-thickness: 1px;
+  text-decoration-color: var(--accent-soft);
+  text-decoration-thickness: 1.5px;
   text-underline-offset: 0.2em;
 }
 
 a:hover {
   color: var(--accent);
+  text-decoration-color: currentColor;
 }
 
 /* Intro */
@@ -105,7 +107,7 @@ a:hover {
   margin-bottom: -1px;
   padding: 0;
   border: 0;
-  border-bottom: 2px solid transparent;
+  border-bottom: 3px solid transparent;
   background: none;
   color: var(--quiet);
   font: inherit;
@@ -151,14 +153,6 @@ a:hover {
   line-height: 1.4;
 }
 
-.title a {
-  text-decoration-color: var(--accent-soft);
-}
-
-.title a:hover {
-  text-decoration-color: currentColor;
-}
-
 .details {
   margin-top: 2px;
   color: var(--quiet);
@@ -181,10 +175,6 @@ a:hover {
 
 .contact dd {
   margin: 0;
-}
-
-.contact a {
-  text-decoration-color: var(--accent-soft);
 }
 
 @media (max-width: 600px) {
