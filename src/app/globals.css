@@ -256,6 +256,30 @@ a:hover {
   margin: 0;
 }
 
+/* A paper cutout at the bottom of the page */
+
+.cat {
+  width: 120px;
+  margin: 88px auto 0;
+  text-align: center;
+}
+
+.cat img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 1px 1px rgb(60 48 40 / 0.35)) drop-shadow(0 4px 6px rgb(60 48 40 / 0.14));
+  transform: rotate(1deg);
+}
+
+.cat figcaption {
+  margin-top: 10px;
+  color: var(--quiet);
+  font-family: var(--font-name), Georgia, serif;
+  font-size: 19px;
+  line-height: 1.2;
+}
+
 @media (max-width: 600px) {
   /* The name crosses the photo's white border. Both are sized from the name, so
      they keep the same overlap on every phone. */

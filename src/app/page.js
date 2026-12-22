@@ -1,7 +1,7 @@
 import { Fragment } from 'react'
 import Image from 'next/image'
 import Tabs from './components/tabs'
-import { contact, photo, writing } from './content'
+import { cat, contact, photo, writing } from './content'
 
 function Title({ text, book, href }) {
   const title = <>{text}{book && <> <cite>{book}</cite></>}</>
@@ -86,6 +86,13 @@ export default function Home() {
           { id: 'contact', label: 'Contact', content: <Contact /> },
         ]}
       />
+
+      {cat && (
+        <figure className="cat">
+          <Image src={cat.src} width={cat.width} height={cat.height} alt={cat.alt} sizes="120px" />
+          <figcaption>{cat.caption}</figcaption>
+        </figure>
+      )}
     </>
   )
 }
