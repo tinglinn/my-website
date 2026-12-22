@@ -1,12 +1,8 @@
 // Everything you are likely to edit lives in this file.
 
-// The photo strip. Each picture is a 3:4 portrait in public/images. Only the first
-// needs a description, since it speaks for the whole strip. An empty list hides it.
-export const photos = [
-  { src: '/images/photobooth-1.jpg', alt: 'Three photo booth portraits of Ting Lin' },
-  { src: '/images/photobooth-2.jpg', alt: '' },
-  { src: '/images/photobooth-3.jpg', alt: '' },
-]
+// The taped photo. The file goes in public/images, without its white border, which
+// the page draws. To hide the photo, set this to null.
+export const photo = { src: '/images/ting.jpg', width: 480, height: 648, alt: 'Ting Lin' }
 
 export const contact = [
   { label: 'Email', text: 'tinglin0708@gmail.com', href: 'mailto:tinglin0708@gmail.com' },
