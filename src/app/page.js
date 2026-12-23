@@ -2,7 +2,8 @@ import { Fragment } from 'react'
 import Image from 'next/image'
 import Confetti from './components/confetti'
 import Tabs from './components/tabs'
-import { cat, contact, photo, writing } from './content'
+import { cat, contact, instagram, photo, writing } from './content'
+import { getPosts } from './instagram'
 
 function Title({ text, book, href }) {
   const title = <>{text}{book && <> <cite>{book}</cite></>}</>
@@ -28,14 +29,40 @@ function Work({ titles, venue, date, note }) {
 }
 
 function Writing() {
-  return writing.map(({ category, works }) => (
-    <section className="category" key={category}>
-      <h2>{category}</h2>
-      <ul>
-        {works.map((work) => <Work key={work.titles[0].text} {...work} />)}
+  return (
+    <>
+      <p className="tab-note">Selected poems, essays, and reporting</p>
+      {writing.map(({ category, works }) => (
+        <section className="category" key={category}>
+          <h2>{category}</h2>
+          <ul>
+            {works.map((work) => <Work key={work.titles[0].text} {...work} />)}
+          </ul>
+        </section>
+      ))}
+    </>
+  )
+}
+
+function Photos({ account, posts }) {
+  return (
+    <>
+      <p className="tab-note">
+        Film photos from <a href={`https://www.instagram.com/${account}/`}>@{account}</a>
+      </p>
+      <ul className="photos">
+        {posts.map(({ id, href, src, srcSet, alt }) => (
+          <li key={id}>
+            <a href={href}>
+              {/* Behold already serves resized copies */}
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={src} srcSet={srcSet} sizes="(max-width: 768px) 33vw, 232px" alt={alt} loading="lazy" />
+            </a>
+          </li>
+        ))}
       </ul>
-    </section>
-  ))
+    </>
+  )
 }
 
 function Contact() {
@@ -51,7 +78,9 @@ function Contact() {
   )
 }
 
-export default function Home() {
+export default async function Home() {
+  const posts = instagram.feed ? await getPosts(instagram.feed) : []
+
   return (
     <>
       <header className="intro">
@@ -82,9 +111,12 @@ export default function Home() {
       </header>
 
       <Tabs
-        label="Selected writing and contact"
+        label="Writing, photos and contact"
         tabs={[
-          { id: 'writing', label: 'Selected Writing', content: <Writing /> },
+          { id: 'writing', label: 'Writing', content: <Writing /> },
+          ...(instagram.feed
+            ? [{ id: 'photos', label: 'Photos', content: <Photos account={instagram.account} posts={posts} /> }]
+            : []),
           { id: 'contact', label: 'Contact', content: <Contact /> },
         ]}
       />
