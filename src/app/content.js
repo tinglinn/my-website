@@ -16,6 +16,13 @@ export const cat = {
   frame: { src: '/images/bean-frame.webp', width: 660, height: 810 },
 }
 
+// The Photos tab shows the latest posts from this Instagram account. `feed` is
+// the address of its JSON feed on behold.so. While it is null, the tab is hidden.
+export const instagram = {
+  account: 'tinglyfilm',
+  feed: null,
+}
+
 export const contact = [
   { label: 'Email', text: 'tinglin0708@gmail.com', href: 'mailto:tinglin0708@gmail.com' },
   { label: 'Twitter', text: '@imtootiredfor', href: 'https://twitter.com/imtootiredfor' },
