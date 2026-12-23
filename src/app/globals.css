@@ -271,40 +271,45 @@ a:hover {
 /* A paper cutout at the bottom of the page */
 
 .cat {
+  --cat: 90px;
   width: fit-content;
-  margin: 48px 6px 0 auto;
+  margin: 64px 16px 0 auto;
   text-align: center;
 }
 
-.cat img {
+.cat-photo {
+  position: relative;
+  width: var(--cat);
+  margin: calc(var(--cat) * 0.23) auto calc(var(--cat) * 0.3);
+}
+
+.cat-cutout {
   display: block;
-  width: 120px;
+  width: 100%;
   height: auto;
-  margin: 0 auto;
   filter: drop-shadow(0 1px 1px rgb(60 48 40 / 0.35)) drop-shadow(0 4px 6px rgb(60 48 40 / 0.14));
   transform: rotate(1deg);
 }
 
+/* Centred on his body, not on the tip of his tail, so it reaches further left */
+.cat-border {
+  position: absolute;
+  top: -29.41%;
+  left: -41.67%;
+  width: 183.33%;
+  max-width: none;
+  height: auto;
+  pointer-events: none;
+}
+
 .cat figcaption {
-  margin-top: 8px;
   color: var(--accent);
   white-space: nowrap;
   font-family: var(--font-hand), cursive;
-  font-size: 30px;
+  font-size: 26px;
   line-height: 1;
   word-spacing: -0.12em;
-  transform: rotate(-3deg);
-}
-
-.star {
-  width: 14px;
-  height: 14px;
-  margin-left: 4px;
-  vertical-align: 2px;
-  fill: var(--accent);
-  stroke: var(--accent);
-  stroke-width: 1.5;
-  stroke-linejoin: round;
+  transform: translateX(calc(var(--cat) * -0.11)) rotate(-3deg);
 }
 
 @media (max-width: 600px) {
@@ -349,21 +354,8 @@ a:hover {
   }
 
   .cat {
-    margin-right: 0;
-  }
-
-  .cat img {
-    width: 84px;
-  }
-
-  .cat figcaption {
-    margin-top: 6px;
-    font-size: 26px;
-  }
-
-  .star {
-    width: 12px;
-    height: 12px;
+    --cat: 84px;
+    margin-right: 4px;
   }
 
   .contact div {
