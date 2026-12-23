@@ -11,6 +11,9 @@ export const cat = {
   height: 679,
   alt: 'A tabby cat with a white chest and paws, sitting and looking to one side',
   caption: 'my cat bean',
+  // The crayon border drawn around the cutout. It is placed to fit this photo,
+  // so a different photo would need a new one. Set to null to hide it.
+  frame: { src: '/images/bean-frame.webp', width: 660, height: 810 },
 }
 
 export const contact = [

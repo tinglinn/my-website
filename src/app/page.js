@@ -91,13 +91,11 @@ export default function Home() {
 
       {cat && (
         <figure className="cat">
-          <Image src={cat.src} width={cat.width} height={cat.height} alt={cat.alt} sizes="(max-width: 600px) 84px, 120px" />
-          <figcaption>
-            {cat.caption}
-            <svg className="star" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M12.9 1.8C13.4 4.3 14.4 6.6 15.3 8.9 17.7 8.7 20.2 8.8 22.8 8.3 20.9 10.4 18.7 12 16.6 13.9 17.6 16.4 18.9 18.9 19.3 21.9 16.9 20.6 14.7 18.7 12.3 17.4 9.9 18.9 7.8 21 4.9 22.4 5.6 19.6 6.9 17.2 7.4 14.6 5.4 12.9 3 11.7 1.2 9.6 3.9 9.4 6.5 9.5 9.2 9 10.6 6.7 11.5 4.1 12.9 1.8Z" />
-            </svg>
-          </figcaption>
+          <div className="cat-photo">
+            <Image className="cat-cutout" src={cat.src} width={cat.width} height={cat.height} alt={cat.alt} sizes="(max-width: 600px) 84px, 120px" />
+            {cat.frame && <Image className="cat-border" {...cat.frame} alt="" sizes="(max-width: 600px) 154px, 220px" />}
+          </div>
+          <figcaption>{cat.caption}</figcaption>
         </figure>
       )}
     </>
