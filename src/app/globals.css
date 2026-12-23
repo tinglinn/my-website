@@ -271,7 +271,7 @@ a:hover {
 /* A paper cutout at the bottom of the page */
 
 .cat {
-  --cat: 120px;
+  --cat: 90px;
   width: fit-content;
   margin: 64px 16px 0 auto;
   text-align: center;
@@ -306,7 +306,7 @@ a:hover {
   color: var(--accent);
   white-space: nowrap;
   font-family: var(--font-hand), cursive;
-  font-size: 30px;
+  font-size: 26px;
   line-height: 1;
   word-spacing: -0.12em;
   transform: translateX(calc(var(--cat) * -0.11)) rotate(-3deg);
@@ -356,10 +356,6 @@ a:hover {
   .cat {
     --cat: 84px;
     margin-right: 4px;
-  }
-
-  .cat figcaption {
-    font-size: 26px;
   }
 
   .contact div {

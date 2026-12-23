@@ -92,8 +92,8 @@ export default function Home() {
       {cat && (
         <figure className="cat">
           <div className="cat-photo">
-            <Image className="cat-cutout" src={cat.src} width={cat.width} height={cat.height} alt={cat.alt} sizes="(max-width: 600px) 84px, 120px" />
-            {cat.frame && <Image className="cat-border" {...cat.frame} alt="" sizes="(max-width: 600px) 154px, 220px" />}
+            <Image className="cat-cutout" src={cat.src} width={cat.width} height={cat.height} alt={cat.alt} sizes="90px" />
+            {cat.frame && <Image className="cat-border" {...cat.frame} alt="" sizes="165px" />}
           </div>
           <figcaption>{cat.caption}</figcaption>
         </figure>
