@@ -277,6 +277,11 @@ a:hover {
   border-radius: 1px;
 }
 
+/* The cat would compete with the photos */
+#panel-photos:not([hidden]) ~ .cat {
+  display: none;
+}
+
 /* Contact */
 
 .contact {
